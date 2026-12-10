@@ -791,3 +791,19 @@ html:not(.gl) .zoom-caption { display: none; }
   @keyframes sheet-in { from { opacity: 0; transform: translateY(40px); } to { opacity: 1; transform: none; } }
   .zoom-caption { bottom: auto; top: 1rem; font-size: 0.62rem; letter-spacing: 0.1em; }
 }
+
+/* The footer stays pinned to the bottom of the screen only where there is room for it. On phones
+   and short windows the page scrolls, and a pinned footer would sit on top of the tabs and the CV
+   link, with its link catching touches meant for the page. There it joins the flow of the page
+   instead: at the bottom of the screen when the page is short, below the content when it is not. */
+@media (max-width: 860px), (max-height: 640px) {
+  .gl .site-footer {
+    position: static;
+    width: 100%;
+    margin: auto 0 0;
+    padding: 2.5rem 0 0;
+    pointer-events: auto;
+  }
+}
+/* the footer is invisible while a section is open, so its link must not catch touches either */
+.gl body.is-panel-open .site-footer .credit a { pointer-events: none; }
