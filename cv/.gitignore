@@ -1,0 +1,5 @@
+# build output; the finished CV is copied to ../cv.pdf
+*.aux
+*.log
+*.out
+cv.pdf

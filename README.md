@@ -10,6 +10,7 @@ assets/js/fibril.js   WebGL2: the fibril at rest and each section's view of it (
 assets/js/abeta-atoms.js  every atom of one 5OQV subunit incl. hydrogens, plus its β-strand ranges
 images/og.png         link-preview image (β-sheet emblem)
 cv.pdf                the downloadable CV
+cv/cv.tex             LaTeX source of cv.pdf (build steps in its header)
 paravastu-lab/        proposed redesign of the Paravastu Lab website (self-contained page + images)
 ```
 
@@ -17,7 +18,7 @@ paravastu-lab/        proposed redesign of the Paravastu Lab website (self-conta
 
 - **Content**: edit the matching `<article class="panel" id="...">` in `index.html`.
   Mark your own name in author lists with `<b class="me">…</b>`.
-- **New CV**: replace `cv.pdf` with a file of the same name.
+- **New CV**: edit `cv/cv.tex`, build it (the commands are in its header) and copy the PDF over `cv.pdf`.
 - **Emblem**: the β-sheet mark is inline SVG in the hero (`.emblem`); `images/og.png` is its raster copy for link previews.
 - **Colors**: change `--accent` and the other tokens at the top of `style.css`.
 

@@ -1,0 +1,133 @@
+% LaTeX source of ../cv.pdf, the downloadable CV.
+%
+% Build:  cd cv && pdflatex cv.tex && pdflatex cv.tex && cp cv.pdf ../cv.pdf
+%         (run it twice so the links settle). Needs TeX Live with microtype, enumitem,
+%         needspace and hyperref; on Debian/Ubuntu: texlive-latex-recommended texlive-latex-extra.
+%
+% Editing: add a publication as one \item in the matching list (the numbering carries on from
+%         Peer-Reviewed Articles into Preprints). \me{...} bolds your name, \cof and \cor add the
+%         co-first (dagger) and co-corresponding (#) marks, \doi{...} adds a linked DOI.
+%         Keep the content in step with index.html.
+
+\documentclass[11pt,letterpaper]{article}
+\usepackage[left=0.8in,right=0.8in,top=0.7in,bottom=0.7in]{geometry}
+\usepackage[utf8]{inputenc}
+\usepackage{microtype}
+\usepackage{enumitem}
+\usepackage{needspace}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,urlcolor=linkblue,linkcolor=linkblue,pdfborder={0 0 0}]{hyperref}
+\definecolor{linkblue}{RGB}{0,0,140}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+
+\setlist[itemize]{leftmargin=13.95pt,itemsep=1pt,topsep=2pt,parsep=0pt,partopsep=0pt}
+\setlist[enumerate]{leftmargin=17.9pt,itemsep=2pt,topsep=2pt,parsep=0pt,partopsep=0pt}
+
+\newcommand{\me}[1]{\textbf{#1}}
+\newcommand{\cof}{$^\dagger$}
+\newcommand{\cor}{$^\#$}
+\newcommand{\doi}[1]{DOI: \href{https://doi.org/#1}{#1}}
+\newcommand{\sect}[1]{\Needspace{80pt}\vspace{12pt}{\bfseries\MakeUppercase{#1}}\par\vspace{12.2pt}\hrule\vspace{10.9pt}}
+\newcommand{\entry}[2]{\textbf{#1}\hfill #2\par}
+
+
+\begin{document}
+
+\begin{center}
+{\LARGE\bfseries DANIEL M. DINAKARAPANDIAN}\\[3pt]
+School of Chemical \& Biomolecular Engineering, Georgia Institute of Technology\\[1pt]
+\href{mailto:dmd9@gatech.edu}{dmd9@gatech.edu}\hspace{7.6pt}$|$\hspace{7.6pt}ORCID: \href{https://orcid.org/0009-0000-0081-3958}{0009-0000-0081-3958}\hspace{7.6pt}$|$\hspace{7.6pt}\href{https://www.linkedin.com/in/danielmanogaran/}{linkedin.com/in/danielmanogaran}
+\end{center}
+
+\vspace{5.3pt}
+\textbf{Research Interests:} biomolecular assembly, amyloid oligomers, designer peptides, molecular dynamics, physical biology of disease.
+
+\vspace{-2pt}\sect{Education}
+\entry{Ph.D., Chemical Engineering}{Aug 2022 -- Present}
+\textit{Georgia Institute of Technology, Atlanta, GA. Advisor: Prof. Anant K. Paravastu.}\par\vspace{4pt}
+\entry{B.Tech., Chemical Engineering}{May 2018}
+\textit{Anna University, Chennai, India. First Class with Distinction.}\par
+
+\sect{Research Experience}
+\entry{Graduate Research Assistant, Paravastu Lab}{Aug 2022 -- Present}
+\textit{School of Chemical \& Biomolecular Engineering, Georgia Tech.}\par\vspace{6.9pt}
+\begin{itemize}
+\item \textit{Thesis (in progress):} Controlling Alzheimer’s Amyloid-$\beta$42 Oligomer Formation by Pathway Selection
+\item Developed a protocol for preparing A$\beta$42 oligomers in the quantity and quality needed for solid-state NMR (\textit{Methods in Enzymology}, 2026).
+\item With the Wood and Raskatov labs, showed that side-chain deamidation at Q15 or N27 redirects A$\beta$42 aggregation and dampens microglial inflammatory responses (\textit{ACS Chemical Neuroscience}, 2025 and 2026).
+\item Apply solid-state NMR, cryo-EM, SEC, CD, FTIR, mass spectrometry (TIMS-TOF), and mass photometry to characterize A$\beta$42 oligomers, fibrils, and designer $\alpha$-helical assemblies.
+\item Run all-atom and coarse-grained MD simulations (NAMD, MARTINI 3) on A$\beta$(16--22) registry states and A$\beta$42 self-assembly; develop Python tools for NMR data analysis and biophysical workflows.
+\item Mentor 10+ undergraduate researchers.
+\end{itemize}\vspace{-4pt}
+\sect{Publications}
+\vspace{-0.8pt}{\small $^\dagger$ Co-first author. $^\#$ Co-corresponding author. Names in \textbf{bold} indicate the author of this CV.}\par\vspace{4pt}
+\textbf{Peer-Reviewed Articles \& Book Chapters}\par\vspace{2pt}
+\begin{enumerate}
+\item Griffin, M.N.\cof, \me{Dinakarapandian, D.M.}\cof, Li, C., Ramaswamy, P., Saheba, S.J., Lee, J., Sudarshan, T.R., Sajimon, M., Wheeler, C.J., Raskatov, J.A., Paravastu, A.K.\cor, Wood, L.B.\cor\ (2026). A$\beta$-42 side chain deamidation at Q15 or N27 modulates protein aggregation and alters microglial cytokines and CD68. \textit{ACS Chemical Neuroscience}. \doi{10.1021/acschemneuro.6c00024}.
+\item Dodd-o, J., Shadpoor, B., Roy, A., Jafari, R., Sudarshan, T.R., Holberton, A., He, D., Coppola, F., \me{Dinakarapandian, D.M.}, Malu, D., Gharati, G., Griffith, A., Rohe-Weiner, H., Patel, S., Bonder, E., Hu, Y., Wood, L., Paravastu, A.K., Kral, P., Kumar, V.A. (2026). Programming angiogenesis with tunable assemblies of multifunctional peptides. \textit{Science Advances} \textbf{12}, eaef5064. \doi{10.1126/sciadv.aef5064}.
+\item \me{Dinakarapandian, D.M.}, Watzlawik, J.O., Sudarshan, T.R., Rosenberry, T.L., Paravastu, A.K. (2026). How to prepare Alzheimer’s amyloid-$\beta$(1--42) oligomer samples with sufficient quantity and quality for biophysical and solid-state NMR measurements. \textit{Methods in Enzymology} \textbf{729}, 419--433. \doi{10.1016/bs.mie.2026.02.002}.
+\item Sajimon, M., Wheeler, C.J., Foley, A.R., Chan, K., Griffin, M.N., \me{Dinakarapandian, D.M.}, Holberton, A., Joy, J., Paravastu, A.K., Wood, L.B., Raskatov, J.A. (2025). Asparagine deamidation attenuates toxicity, aggregation, and microglial responses of Alzheimer’s amyloid-$\beta$. \textit{ACS Chemical Neuroscience} \textbf{16}, 4076--4085. \doi{10.1021/acschemneuro.5c00544}.
+\item Mondal, M., Jankoski, P.E., Lee, L.D., \me{Dinakarapandian, D.M.}, Chiu, T.-Y., Swetman, W.S., Wu, H., Paravastu, A.K., Clemons, T.D., Rangachari, V. (2024). Reversible disulfide bond cross-links as tunable levers of phase separation in designer biomolecular condensates. \textit{Journal of the American Chemical Society} \textbf{146}, 25299--25311. \doi{10.1021/jacs.4c09557}.
+\end{enumerate}
+\vspace{2pt}
+\textbf{Preprints}\par\vspace{2pt}
+\begin{enumerate}[resume]
+\item \me{Dinakarapandian, D.M.}\cof, Sudarshan, T.R.\cof, Griffin, M.N.\cof, Ramaswamy, P., Nguyen, P.H., Chiu, T.-Y., Li, C., Kamalaldinezabadi, S.S., Watzlawik, J.O., Rosenberry, T.L., Stagg, S.M., Wen, Z.\cor, Wood, L.B.\cor, Paravastu, A.K. (2026). Stimulating microglial neuroinflammation with amyloid-beta oligomers compatible with solid-state NMR structural characterization. \textit{bioRxiv}. \doi{10.64898/2026.10.14.759149}.
+\item Das, A.\cof, Wang, F.\cof, \me{Dinakarapandian, D.M.}\cof, Wang, S., Wong, K.M., Robang, A.S., Sudarshan, T.R., Li, J., Nijhawan, A.K., Zuo, X., Dunin-Horkawicz, S., Paravastu, A.K.\cor, Egelman, E.H.\cor, Conticello, V.P.\cor\ (2026). Reprogramming coiled-coil design principles to create cross-$\alpha$ peptide filaments. \textit{ChemRxiv}. \doi{10.26434/chemrxiv.15006530/v1}.
+\end{enumerate}\vspace{-4pt}
+\sect{Conference Presentations}
+\textbf{Talks}\par\vspace{2pt}
+\begin{itemize}
+\item \me{Dinakarapandian, D.M.}, Griffin, M., Wood, L., Paravastu, A.K. AIChE Annual Meeting 2026 (American Institute of Chemical Engineers). “Decoding the registry: how an out-of-register $\beta$-sheet motif governs A$\beta$42 oligomer formation.”
+\item \me{Dinakarapandian, D.M.}, Ramaswamy, P., Griffin, M., Sudarshan, T.R., Wood, L., Paravastu, A.K. AIChE Annual Meeting 2025 (American Institute of Chemical Engineers). “Deamidation in Alzheimer’s amyloid beta (1--42) redirects aggregation pathways and reduces toxic oligomer formation.”
+\item \me{Dinakarapandian, D.M.} Georgia Magnetic Resonance Symposium, hosted by Emory University, Atlanta, GA. “The distinction between amyloid fibril and oligomer assembly pathways for Alzheimer’s amyloid-$\beta$ peptides.” Dec 12, 2024. \textit{Invited talk.}
+\end{itemize}
+\vspace{2pt}
+\textbf{Posters}\par\vspace{2pt}
+\begin{itemize}
+\item \me{Dinakarapandian, D.M.}, et al. ACS Spring 2026 (American Chemical Society), “Deamidation of amyloid beta(1--42) redirects aggregation pathway and alters microglial response.”
+\item \me{Dinakarapandian, D.M.}, Das, A., Robang, A.S., Conticello, V.P., Paravastu, A.K. SERMACS 2024 (Southeastern Regional Meeting of the American Chemical Society). “Combining solid-state NMR and cryo-EM to probe structure of a designer $\alpha$-helical filament.” Presented at the 52nd Southeastern Magnetic Resonance Conference (SEMRC) session. \textbf{Best Poster Award.}
+\end{itemize}\vspace{-4pt}
+\sect{Peer Review}
+\vspace{-1.8pt}\begin{tabular*}{\textwidth}{@{}l@{\extracolsep{\fill}}r@{}}
+Reviewer, \textit{Communications Chemistry} (Springer Nature) & 2026\\[2pt]
+Book chapter reviewer, \textit{Fibrous Proteins: Structures and Mechanisms} (Springer Nature) & 2025\\[2pt]
+Reviewer, President’s Undergraduate Research Awards (PURA), Georgia Tech & Fall 2025\\
+\end{tabular*}\vspace{-1.1pt}
+
+\Needspace{125pt}\sect{Awards \& Honors}\vspace{-2pt}
+\begin{itemize}
+\item Eckert Graduate Fellowship, School of Chemical \& Biomolecular Engineering, Georgia Tech \hfill 2026
+\item Best Mentor Award, Nakatani Foundation/Georgia Tech \hfill 2025
+\item Best Poster Award, Southeastern Magnetic Resonance Conference (SEMRC) \hfill 2024
+\item Petit Mentorship Award, Georgia Tech \hfill 2024
+\item BASF Capstone Scholarship, Georgia Tech \hfill 2024
+\item First Class with Distinction, Department of Chemical Engineering, Anna University \hfill 2018
+\end{itemize}\vspace{-4pt}
+\sect{Industry Experience}
+\entry{Data Analyst, Alexa Shopping --- Amazon Inc.}{Oct 2021 -- Aug 2022}
+\textit{Chennai, India.}\par\vspace{6.9pt}
+\begin{itemize}
+\item Conducted root-cause analysis of voice-query goal success/failure rates across US, UK, and AU domains; partnered with the Natural Language Understanding team to fix recurring failures in ASR, Intent, and Alexa neural-network components.
+\item Built 10+ automated workflows (GYRO module, Redshift) that streamlined data-processing pipelines for ASR diagnostics.
+\end{itemize}\vspace{5pt}
+\entry{Process Engineer --- Manali Petrochemicals Ltd.}{Oct 2018 -- Sep 2021}
+\textit{Chennai, India.}\par\vspace{6.9pt}
+\begin{itemize}
+\item Drove plant-productivity projects across adsorption towers, multi-effect evaporators, and distillation columns (pressurized and vacuum) to improve capacity and reduce cost.
+\item Improved plant data-analytics integration with Yokogawa Centum-VP DCS, reducing downtime and improving cost efficiency.
+\end{itemize}\vspace{-4pt}
+\sect{Leadership \& Service}
+\entry{Nakatani Graduate Mentor}{Fall 2025 \& Fall 2026}
+\textit{Nakatani Research \& International Experiences for students, Nakatani Foundation/Georgia Tech.}\par\vspace{4pt}
+\entry{Petit Scholars Mentor}{2025}
+\textit{Petit Undergraduate Research Scholars Program, Parker H. Petit Institute for Bioengineering and Bioscience, Georgia Tech.}\par
+
+\sect{Technical Skills}
+\textbf{Structural \& Biophysical:} solid-state NMR; solution NMR; cryo-EM; SEC/FPLC; RP-HPLC; circular dichroism; FTIR; LC--MS; native mass spectrometry (TIMS-TOF); mass photometry; SDS-PAGE; solid-phase peptide synthesis (Fmoc, CEM Liberty Blue).\par\vspace{2pt}
+\textbf{Computational:} Python, R, MATLAB, Mathematica; NAMD, VMD, GROMACS; MARTINI 3, CALVADOS 2; SPINEVOLUTION; Packmol, MDAnalysis, DSSP; Aspen.
+
+\end{document}
