@@ -11,7 +11,6 @@ assets/js/abeta-atoms.js  every atom of one 5OQV subunit incl. hydrogens, plus i
 images/og.png         link-preview image (β-sheet emblem)
 cv.pdf                the downloadable CV
 cv/cv.tex             LaTeX source of cv.pdf (build steps in its header)
-paravastu-lab/        proposed redesign of the Paravastu Lab website (self-contained page + images)
 ```
 
 ## Editing
@@ -39,11 +38,3 @@ Preview locally with `python3 -m http.server`, then open http://localhost:8000.
 
 Live at **https://ddinakarapandian.github.io**. GitHub Pages rebuilds from `main` (root)
 automatically about a minute after each push.
-
-## Paravastu Lab redesign
-
-`paravastu-lab/index.html` is a proposed redesign of https://sites.gatech.edu/paravastulab/,
-live at **https://ddinakarapandian.github.io/paravastu-lab/**. It is one self-contained page;
-photos live in `paravastu-lab/images/` (`people/`, `lab/`, and the research figures).
-It carries a `noindex` tag and a "proposed redesign" banner so it doesn't compete with the
-official site; remove both if the lab adopts it here.
